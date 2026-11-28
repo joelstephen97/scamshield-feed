@@ -969,6 +969,7 @@
   "||app-lido-v9.com^",
   "||app-mav.xyz^",
   "||app-metamask.com^",
+  "||app-monbridge.com^",
   "||app-morpho-v7.com^",
   "||app-multichains.vercel.app^",
   "||app-multidappserverid.pages.dev^",
@@ -1712,7 +1713,6 @@
   "||catevent.org^",
   "||cavalier-house.cc^",
   "||caymana.me^",
-  "||cba-arts.org^",
   "||cbgemcredentialorg.web.app^",
   "||cbridge.online^",
   "||cc77.us^",
@@ -4027,6 +4027,7 @@
   "||kraioken-logein.gitbook.io^",
   "||krakcekravlogin.gitbook.io^",
   "||krakecnlogs.gitbook.io^",
+  "||krakenclir.com^",
   "||krakennylog.gitbook.io^",
   "||krakenynlogin.gitbook.io^",
   "||krypt-crest.netlify.app^",
@@ -4999,7 +5000,6 @@
   "||mintingnow-opnsea51.vercel.app^",
   "||mintingnow-opnsea53.vercel.app^",
   "||mintingnow-opnsea54.vercel.app^",
-  "||mintingnow-opnsea55.vercel.app^",
-  "||mintlink32.vercel.app^"
+  "||mintingnow-opnsea55.vercel.app^"
  ]
 }
