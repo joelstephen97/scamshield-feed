@@ -1,5 +1,5 @@
 {
- "version": 20785,
+ "version": 20786,
  "rules": [
   "||ethereum-mixer.io^",
   "||kryptomixer.io^",
@@ -44,7 +44,6 @@
   "||amlcheckwallet.com^",
   "||aomicwallet.github.io^",
   "||aposicilia.com^",
-  "||app-hyperilquid.org^",
   "||app-pancakesw-v4.com^",
   "||app.thorrswap.finance^",
   "||apygater.web.app^",
@@ -74,6 +73,7 @@
   "||bookish-waffle-6n6g.vercel.app^",
   "||boomchange.com^",
   "||boomchange.io^",
+  "||borderclick.com^",
   "||bs2best.at^",
   "||busanopen.org^",
   "||buscat.cat^",
@@ -388,7 +388,6 @@
   "||roberthood.net^",
   "||robinnhodlognw.github.io^",
   "||robiox.com.py^",
-  "||roblox.com.kz^",
   "||roblox.com.py^",
   "||roblox.gs^",
   "||roblox.mq^",
@@ -616,7 +615,6 @@
   "||abgreen.com.br^",
   "||ablerefrigeration.com^",
   "||abmcarrelli.it^",
-  "||abstract-rewards.top^",
   "||abtekdoor.com^",
   "||abundant-boots-raspy.on-fleek.app^",
   "||acc-update-netflix.click^",
@@ -704,7 +702,6 @@
   "||airdrop-manta.com^",
   "||airdrop-mantaa.pages.dev^",
   "||airdrop-melaniamemes.com^",
-  "||airdrop-micro3.com^",
   "||airdrop-pancakeswap.web.app^",
   "||airdrop-pendle.finance^",
   "||airdrop-polymarket.com^",
@@ -963,6 +960,7 @@
   "||app-hsbc.priiphub.com^",
   "||app-hyper-liq-v2.com^",
   "||app-hyper-liq-v4.com^",
+  "||app-hyperilquid.org^",
   "||app-ink-finance.pages.dev^",
   "||app-jumper-launch.com^",
   "||app-jumper-v7.com^",
@@ -1513,7 +1511,6 @@
   "||bookmark-plum-zeta.vercel.app^",
   "||bookme.com^",
   "||boomaya.com^",
-  "||borderclick.com^",
   "||bordrsolana.com^",
   "||bored-gamma.vercel.app^",
   "||boredapeyachtclubdrop.online^",
@@ -1694,7 +1691,6 @@
   "||case-id-1000228253692.counselschambers.co.uk^",
   "||case-id-1000228264384.counselschambers.co.uk^",
   "||case36842.agency-partner-apply.com^",
-  "||casestudyouiazza.pages.dev^",
   "||cashback-npc.com^",
   "||cashcat-robinhd.xyz^",
   "||cashcatstoken.com^",
@@ -5000,6 +4996,10 @@
   "||mintingnow-opnsea51.vercel.app^",
   "||mintingnow-opnsea53.vercel.app^",
   "||mintingnow-opnsea54.vercel.app^",
-  "||mintingnow-opnsea55.vercel.app^"
+  "||mintingnow-opnsea55.vercel.app^",
+  "||mintlink32.vercel.app^",
+  "||mintlink4.vercel.app^",
+  "||mintlink6.vercel.app^",
+  "||mintluckiest32.vercel.app^"
  ]
 }
