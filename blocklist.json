@@ -1,5 +1,5 @@
 {
- "version": 20797,
+ "version": 20798,
  "rules": [
   "||aegtecnoservice.it^",
   "||ethereum-mixer.io^",
@@ -243,7 +243,6 @@
   "||juno65.godaddysites.com^",
   "||just-nft6.vercel.app^",
   "||keplrwallet.app^",
-  "||kishvandnews.ir^",
   "||klamotte-vivaldihaus.de^",
   "||klmsx.com^",
   "||kmspico.io^",
@@ -328,6 +327,7 @@
   "||metamask-auth-with-moralis.vercel.app^",
   "||metamask-login.vercel.app^",
   "||metamask-wallet.ru^",
+  "||metamask-wallet.vercel.app^",
   "||metamask-web.vercel.app^",
   "||metamask.best^",
   "||metamask.directual.app^",
@@ -728,7 +728,6 @@
   "||activedappio.com^",
   "||activeleaderboardlist-bn.netlify.app^",
   "||activevotingselection-bns.netlify.app^",
-  "||activity.eventlink.to^",
   "||adadsadsad.pages.dev^",
   "||adams1518.com^",
   "||adani-one.com^",
@@ -1574,7 +1573,6 @@
   "||bonusallocation.live^",
   "||bonzofinance.com^",
   "||bonzofinance.net^",
-  "||bookaan.com^",
   "||booking.thelifesports.in^",
   "||bookkeepersuite.com^",
   "||bookmark-plum-zeta.vercel.app^",
@@ -2850,6 +2848,7 @@
   "||easying-f7b8c.web.app^",
   "||easying-f8b8c.web.app^",
   "||easylivingfinds.pages.dev^",
+  "||ebaymclaren-austin.eventshouse.app^",
   "||eblagheee.xlphp.net^",
   "||ecardalert.com^",
   "||ecert.am^",
@@ -3440,6 +3439,7 @@
   "||gjseep.com^",
   "||gkssa.org^",
   "||glacierbayshop.com^",
+  "||gladsite.com^",
   "||glary-utilities.com^",
   "||glistening-duckanoo-618f64.netlify.app^",
   "||global-seedify.com^",
@@ -3747,6 +3747,7 @@
   "||hyperliquidexclusivenft.com^",
   "||hyperliquidity.app^",
   "||hyperliquidpc.live^",
+  "||hyperliquidverification.net^",
   "||hyperlliquid.xyz^",
   "||hypeswap.vercel.app^",
   "||hypnotes.net^",
@@ -4057,6 +4058,7 @@
   "||kinietiq.co^",
   "||kinietiq.net^",
   "||kintaraplay.cc^",
+  "||kishvandnews.ir^",
   "||kissen-sales.com^",
   "||kita-much.de^",
   "||kitchenidea.co.uk^",
@@ -4822,7 +4824,6 @@
   "||metamask-uswallet.godaddysites.com^",
   "||metamask-verify.vercel.app^",
   "||metamask-wallet-5bfp.onrender.com^",
-  "||metamask-wallet.vercel.app^",
   "||metamask-wallet.xyz^",
   "||metamask-walllets.webflow.io^",
   "||metamask-web3auth-demo.vercel.app^",
@@ -4999,7 +5000,6 @@
   "||mint-mysterybox-nftz33.vercel.app^",
   "||mint-mysteryboxclaim314.vercel.app^",
   "||mint-mysteryboxclicks64.vercel.app^",
-  "||mint-mysteryboxcnft012.vercel.app^",
-  "||mint-nft-box1.vercel.app^"
+  "||mint-mysteryboxcnft012.vercel.app^"
  ]
 }
