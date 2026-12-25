@@ -1,5 +1,5 @@
 {
- "version": 20811,
+ "version": 20812,
  "rules": [
   "||ethereum-mixer.io^",
   "||2h.ae^",
@@ -1900,6 +1900,7 @@
   "||buddylv.com^",
   "||bugahomes.com^",
   "||bugfixmainnetsolve.xyz^",
+  "||buhtaobmena.cfd^",
   "||builderdeckexpo.com^",
   "||buildnfts-box.web.app^",
   "||buildproject-nfts.web.app^",
@@ -4620,7 +4621,6 @@
   "||letfinishthisonceagain.weebly.com^",
   "||lethiminh.id.vn^",
   "||letoxplay.com^",
-  "||letsexchange.top^",
   "||letstalkaboutmoney.ca^",
   "||levelbikes.de^",
   "||leveragefresh.com^",
