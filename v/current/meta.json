@@ -1,27 +1,27 @@
 {
- "version": "2027010203",
- "generatedAt": "2027-01-02T03:59:35.016Z",
+ "version": "2027010212",
+ "generatedAt": "2027-01-02T12:47:30.786Z",
  "counts": {
-  "block": 629771,
-  "warn": 1058287,
-  "total": 1688062
+  "block": 630100,
+  "warn": 1056632,
+  "total": 1686736
  },
  "sha256": {
-  "set40": "eae484fdce1f2cb4de11b1494ce724d89adec3ea28f77de592aa79dd4a8019db",
-  "warn40": "7faae1d5c8fb66829c8168f12f6c524677eea4906e9b83913b18443da49bc88e",
-  "deltaFromPrev": "a514a75664b51d922ea2bceaafe60f340792dcd296d4e41a77f59a21ea7ddaea"
+  "set40": "20e99987c3711c6604b9bb8deaf1e7c94fefb02a7a815f33c58a15945348bc85",
+  "warn40": "824e1c94162aa3999a79b3f633b7467164c7489b348bb2b635188f51e87f1b3d",
+  "deltaFromPrev": "d99323a0d2eb6ff2688f3007c65bd0419d87e54070f9b4906ae037f2c50043a1"
  },
- "prev": "2027010123",
+ "prev": "2027010203",
  "urls": {
-  "cdn": "https://cdn.jsdelivr.net/gh/joelstephen97/scamshield-feed@v2027010203/v/current/",
+  "cdn": "https://cdn.jsdelivr.net/gh/joelstephen97/scamshield-feed@v2027010212/v/current/",
   "fallback": "https://raw.githubusercontent.com/joelstephen97/scamshield-feed/main/v/current/"
  },
  "ttlHours": 6,
  "nrd": {
   "file": "nrd.bloom",
-  "sha256": "964220250e07bd347c76f12905607542ebe115c249f439f385f7e26153048d11",
-  "n": 6532478,
-  "mBits": 72038560,
+  "sha256": "0c398381c025a286f8da1f86efb7fb09f98310d4209e699453d6fd2887578f41",
+  "n": 6309754,
+  "mBits": 69582416,
   "k": 7,
   "windowDays": 14
  }
